@@ -27,7 +27,7 @@ function Money(){
             <button  onClick = {myFunc} disabled={false}>눌러봐요~</button> 
             <br></br>      
             <span style = {style_1}>
-                이 강의 좋아요!! (수정버전)
+                이 강의 좋아요!! (수정버전)..
             </span>
         </>
     )
